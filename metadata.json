@@ -1,0 +1,6 @@
+{
+  "name": "VISIONCRAFT STUDIO",
+  "description": "Creative Video Production — Custom video package selection and direct WhatsApp booking portal for VISIONCRAFT STUDIO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
